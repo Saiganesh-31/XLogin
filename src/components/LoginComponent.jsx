@@ -7,7 +7,7 @@ export default function LoginComponent ({ username, password, handleSubmit, hand
             {error && <p>{error}</p>}
             <form onSubmit={handleSubmit}>
                 <div>
-                    <label>UserName:</label>
+                    <label>Username:</label>
                     <input type="text" value={username} placeholder="username" onChange={handleUserNameChange} />
                 </div>
                 <div>
